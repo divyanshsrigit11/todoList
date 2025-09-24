@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #2c3e50, #4a235a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main Container */
+.todo-container {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 25px 30px;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.todo-container h2 {
+    color: #0d2145;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* input & Add Button */
+.input-area {
+    display: flex;
+    border-radius: 30px;
+    background-color: #f0f2f5;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.input-area input {
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    background-color: transparent;
+    font-family: 'Poppins', sans-serif;
+}
+
+.input-area input::placeholder {
+    color: #999;
+}
+
+.input-area button {
+    border: none;
+    outline: none;
+    background-color: #ff6b6b;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 12px 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.input-area button:hover {
+    background-color: #ff4757;
+}
+
+/* List Styling (div -> ul -> li) */
+.list-wrapper ul {
+    list-style: none;
+}
+
+.list-wrapper li {
+    display: flex;
+    align-items: center;
+    padding: 12px 5px;
+    user-select: none;
+}
+
+.list-wrapper li p {
+    flex-grow: 1;
+    margin: 0 15px;
+    color: #444;
+}
+
+/* delete Button */
+.delete-btn i {
+    transition: color 0.3s ease;
+}
+
+.delete-btn:hover i {
+    color: #ff4757;
+}
+
+/* clear all */
+/* Center align */
+.text-center {
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Clear All button style */
+.clear-btn {
+    background-color: #dc3545;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    transition: 0.3s;
+    visibility: hidden;
+}
+
+.clear-btn:hover {
+    background-color: #a71d2a;
+}
